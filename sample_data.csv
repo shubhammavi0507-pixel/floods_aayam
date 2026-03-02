@@ -1,0 +1,11 @@
+location,number_of_people,injury_severity,water_level,elderly_present,children_present,medical_emergency,food_shortage,hours_waiting
+Riverside District,45,4,2.5,1,1,1,1,12
+Central Park Area,12,2,1.2,0,1,0,1,6
+North Bridge Zone,80,5,3.8,1,1,1,0,18
+Harbor View,30,3,2.0,0,0,1,1,9
+East Village,20,1,0.8,1,0,0,0,4
+Sunset Hills,55,4,3.1,1,1,0,1,15
+Downtown Core,100,5,4.2,1,1,1,1,24
+Lakeshore Drive,25,2,1.5,0,1,0,0,7
+Market Street,15,3,1.0,1,0,1,1,5
+Green Valley,40,2,2.2,0,0,0,1,10
